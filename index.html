@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Місія: Код безпеки</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="background-circle one"></div>
+<div class="background-circle two"></div>
+
+<div class="container">
+
+    <img src="logo.png" class="logo">
+
+    <div class="hub">
+
+        Інформаційно-освітній ХАБ<br>
+        <strong>"Кривий Ріг. Демайнінг"</strong>
+
+    </div>
+
+    <!-- ЕКРАН 1 -->
+
+    <div id="login">
+
+        <div class="level">
+            РІВЕНЬ ДОСТУПУ
+        </div>
+
+        <h1>МІСІЯ<br>КОД БЕЗПЕКИ</h1>
+
+        <p class="text">
+            Для отримання доступу введіть цифровий код,
+            який ви отримали після виконання місії.
+        </p>
+
+        <input
+            id="password"
+            type="password"
+            placeholder="Введіть код">
+
+        <button onclick="checkPassword()">
+
+            ВІДКРИТИ ДОСТУП
+
+        </button>
+
+        <p id="error"></p>
+
+    </div>
+
+    <!-- ЕКРАН 2 -->
+
+    <div id="page1" class="hidden">
+
+        <div class="access">
+
+            ДОСТУП ДОЗВОЛЕНО
+
+        </div>
+
+        <h2>
+
+            ФРАГМЕНТ ВІДКРИТО
+
+        </h2>
+
+        <p class="message">
+
+            Вітаємо!
+
+            <br><br>
+
+            Ви успішно відновили один із фрагментів
+            Коду безпеки.
+
+            <br><br>
+
+            Але справжня сила коду —
+            це знання, які можуть
+            врятувати життя.
+
+        </p>
+
+        <button onclick="nextPage()">
+
+            ПРОДОВЖИТИ
+
+        </button>
+
+    </div>
+
+    <!-- ЕКРАН 3 -->
+
+    <div id="page2" class="hidden">
+
+        <h2>
+
+            КОД БЕЗПЕКИ
+
+        </h2>
+
+        <div class="code">
+    ЗУПИНИСЬ<br>
+    НЕ ЧІПАЙ<br>
+    ВІДІЙДИ НА БЕЗПЕЧНУ ВІДСТАНЬ<br>
+    ПОВІДОМ 101 АБО 102
+</div>
+
+        <button onclick="finish()">
+
+            МІСІЮ ВИКОНАНО
+
+        </button>
+
+    </div>
+
+    <!-- ЕКРАН 4 -->
+
+    <div id="finish" class="hidden">
+
+        <h2>
+
+            ДЯКУЄМО!
+
+        </h2>
+
+        <p class="message">
+
+            Ви успішно завершили місію.
+
+            <br><br>
+
+            Пам'ятайте:
+
+            <br><br>
+
+            Кожен, хто знає алгоритм дій,
+
+            робить громаду безпечнішою.
+
+        </p>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
